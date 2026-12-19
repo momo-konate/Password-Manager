@@ -110,9 +110,9 @@ else:
                        font=("Arial", 20, "bold"))
 canvas.grid(row=0, column=1)
 
-Label(text="Website:", bg="white").grid(row=1, column=0, sticky="e")
-Label(text="Email/Username:", bg="white").grid(row=2, column=0, sticky="e")
-Label(text="Password:", bg="white").grid(row=3, column=0, sticky="e")
+Label(text="Website / App:", bg="white").grid(row=1, column=0, sticky="e")
+Label(text="Email/Nom d'utilisateur:", bg="white").grid(row=2, column=0, sticky="e")
+Label(text="Mot de passe:", bg="white").grid(row=3, column=0, sticky="e")
 
 website_entry = Entry(width=35)
 website_entry.grid(row=1, column=1, columnspan=2, sticky="ew")
@@ -125,7 +125,7 @@ email_entry.insert(0, DEFAULT_EMAIL)
 password_entry = Entry(width=21)
 password_entry.grid(row=3, column=1, sticky="ew")
 
-Button(text="Generate Password", command=generate_password).grid(row=3, column=2)
+Button(text="Générer un mot de passe", command=generate_password).grid(row=3, column=2)
 Button(text="Add", width=36, command=save).grid(row=4, column=1, columnspan=2, sticky="ew")
 
 window.mainloop()
